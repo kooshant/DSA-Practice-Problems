@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0032-longest-valid-parentheses](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0032-longest-valid-parentheses) |
 | [0067-add-binary](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0067-add-binary) |
 | [0139-word-break](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0139-word-break) |
+| [0151-reverse-words-in-a-string](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0344-reverse-string) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0011-container-with-most-water](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0011-container-with-most-water) |
 | [0086-partition-list](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0086-partition-list) |
+| [0151-reverse-words-in-a-string](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0151-reverse-words-in-a-string) |
 | [0287-find-the-duplicate-number](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0443-string-compression) |
