@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0039-combination-sum) |
+| [0049-group-anagrams](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0066-plus-one) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0001-two-sum](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0049-group-anagrams) |
 | [0139-word-break](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0139-word-break) |
 | [0205-isomorphic-strings](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0217-contains-duplicate) |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0013-roman-to-integer](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0067-add-binary) |
 | [0139-word-break](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0151-reverse-words-in-a-string) |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/kooshant/DSA-Practice-Problems/tree/master/0217-contains-duplicate) |
